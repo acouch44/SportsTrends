@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:48:22Z",
+  "generated_at": "2026-11-30T23:30:32Z",
   "charts": [
     {
       "id": "nba/three-pointers-race",
@@ -15,8 +15,8 @@
         "three-point",
         "records"
       ],
-      "data_through": "2026-11-29",
-      "generated_at": "2026-11-29T18:48:21Z"
+      "data_through": "2026-11-30",
+      "generated_at": "2026-11-30T23:30:31Z"
     },
     {
       "id": "nba/three-point-rate",
@@ -31,8 +31,8 @@
         "three-point",
         "shooting"
       ],
-      "data_through": "2026-11-29",
-      "generated_at": "2026-11-29T18:48:21Z"
+      "data_through": "2026-11-30",
+      "generated_at": "2026-11-30T23:30:31Z"
     },
     {
       "id": "nba/shot-chart-shift",
@@ -48,8 +48,8 @@
         "midrange",
         "three-point"
       ],
-      "data_through": "2026-11-29",
-      "generated_at": "2026-11-29T18:48:21Z"
+      "data_through": "2026-11-30",
+      "generated_at": "2026-11-30T23:30:31Z"
     },
     {
       "id": "nfl/fourth-down-go-rate",
@@ -64,8 +64,8 @@
         "analytics",
         "fourth-down"
       ],
-      "data_through": "2026-11-27",
-      "generated_at": "2026-11-28T18:20:11Z"
+      "data_through": "2026-11-29",
+      "generated_at": "2026-11-30T23:30:32Z"
     },
     {
       "id": "nfl/pass-rate-era",
@@ -80,8 +80,8 @@
         "offense",
         "run-vs-pass"
       ],
-      "data_through": "2026-11-27",
-      "generated_at": "2026-11-28T18:20:12Z"
+      "data_through": "2026-11-29",
+      "generated_at": "2026-11-30T23:30:32Z"
     },
     {
       "id": "nfl/kickoff-return-rate",
@@ -90,14 +90,14 @@
       "kind": "line",
       "title": "The kickoff return is back",
       "subtitle": "What happens on a regular-season kickoff, 1999 to today",
-      "hook": "In 1999, 87% of kickoffs were returned. By 2023 it was 23%. In 2026: 83%.",
+      "hook": "In 1999, 87% of kickoffs were returned. By 2023 it was 23%. In 2026: 82%.",
       "tags": [
         "trend",
         "special-teams",
         "rule-change"
       ],
-      "data_through": "2026-11-27",
-      "generated_at": "2026-11-28T18:20:12Z"
+      "data_through": "2026-11-29",
+      "generated_at": "2026-11-30T23:30:32Z"
     },
     {
       "id": "nfl/passing-yards-race",
@@ -112,8 +112,8 @@
         "quarterbacks",
         "records"
       ],
-      "data_through": "2026-11-27",
-      "generated_at": "2026-11-28T18:20:12Z"
+      "data_through": "2026-11-29",
+      "generated_at": "2026-11-30T23:30:32Z"
     },
     {
       "id": "nfl/wp-rollercoaster",
