@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T04:49:07Z",
+  "generated_at": "2026-12-16T19:59:55Z",
   "charts": [
     {
       "id": "nba/three-pointers-race",
@@ -15,8 +15,8 @@
         "three-point",
         "records"
       ],
-      "data_through": "2026-12-15",
-      "generated_at": "2026-12-16T04:49:06Z"
+      "data_through": "2026-12-16",
+      "generated_at": "2026-12-16T19:59:54Z"
     },
     {
       "id": "nba/three-point-rate",
@@ -31,8 +31,8 @@
         "three-point",
         "shooting"
       ],
-      "data_through": "2026-12-15",
-      "generated_at": "2026-12-16T04:49:06Z"
+      "data_through": "2026-12-16",
+      "generated_at": "2026-12-16T19:59:54Z"
     },
     {
       "id": "nba/shot-chart-shift",
@@ -48,8 +48,8 @@
         "midrange",
         "three-point"
       ],
-      "data_through": "2026-12-15",
-      "generated_at": "2026-12-16T04:49:06Z"
+      "data_through": "2026-12-16",
+      "generated_at": "2026-12-16T19:59:54Z"
     },
     {
       "id": "nfl/fourth-down-go-rate",
