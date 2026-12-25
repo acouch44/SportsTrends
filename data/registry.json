@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T17:23:55Z",
+  "generated_at": "2026-12-25T17:18:53Z",
   "charts": [
     {
       "id": "nba/three-pointers-race",
@@ -64,8 +64,8 @@
         "analytics",
         "fourth-down"
       ],
-      "data_through": "2026-12-21",
-      "generated_at": "2026-12-22T17:38:07Z"
+      "data_through": "2026-12-24",
+      "generated_at": "2026-12-25T17:18:52Z"
     },
     {
       "id": "nfl/pass-rate-era",
@@ -80,8 +80,8 @@
         "offense",
         "run-vs-pass"
       ],
-      "data_through": "2026-12-21",
-      "generated_at": "2026-12-22T17:38:07Z"
+      "data_through": "2026-12-24",
+      "generated_at": "2026-12-25T17:18:53Z"
     },
     {
       "id": "nfl/kickoff-return-rate",
@@ -96,8 +96,8 @@
         "special-teams",
         "rule-change"
       ],
-      "data_through": "2026-12-21",
-      "generated_at": "2026-12-22T17:38:07Z"
+      "data_through": "2026-12-24",
+      "generated_at": "2026-12-25T17:18:53Z"
     },
     {
       "id": "nfl/passing-yards-race",
@@ -112,8 +112,8 @@
         "quarterbacks",
         "records"
       ],
-      "data_through": "2026-12-21",
-      "generated_at": "2026-12-22T17:38:08Z"
+      "data_through": "2026-12-24",
+      "generated_at": "2026-12-25T17:18:53Z"
     },
     {
       "id": "nfl/wp-rollercoaster",
